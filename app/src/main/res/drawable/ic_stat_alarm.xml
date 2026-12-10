@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Status-bar icon: white alarm clock silhouette -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path android:fillColor="#FFFFFFFF" android:pathData="M3.5,7.2 a3,3 0 0,1 4,-4.3 z M20.5,7.2 a3,3 0 0,0 -4,-4.3 z" />
+    <path android:fillColor="#FFFFFFFF" android:fillType="evenOdd" android:pathData="M12,4.5 a8,8 0 1,0 0.01,0 z M12,6.5 a6,6 0 1,1 -0.01,0 z" />
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="1.8" android:strokeLineCap="round" android:pathData="M12,8.5 L12,12.5 L14.8,14.2" />
+</vector>

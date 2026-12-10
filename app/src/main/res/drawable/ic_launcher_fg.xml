@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Cute alarm-clock mascot, kept inside the 66dp adaptive-icon safe zone -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- bells -->
+    <path android:fillColor="#FFC93C" android:pathData="M30,36 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0" />
+    <path android:fillColor="#FFC93C" android:pathData="M60,36 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0" />
+    <!-- rim -->
+    <path android:fillColor="#FF7A00" android:pathData="M26,58 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0" />
+    <!-- face -->
+    <path android:fillColor="#FFFDF5" android:pathData="M31,58 a23,23 0 1,0 46,0 a23,23 0 1,0 -46,0" />
+    <!-- hour marks -->
+    <path android:strokeColor="#8A5A00" android:strokeWidth="3" android:strokeLineCap="round" android:pathData="M54,38 L54,42 M74,58 L70,58 M54,78 L54,74 M34,58 L38,58" />
+    <!-- hour hand -->
+    <path android:strokeColor="#3D5AFE" android:strokeWidth="5" android:strokeLineCap="round" android:pathData="M54,58 L45,50" />
+    <!-- minute hand -->
+    <path android:strokeColor="#FF3D7F" android:strokeWidth="4" android:strokeLineCap="round" android:pathData="M54,58 L64,43" />
+    <!-- centre -->
+    <path android:fillColor="#3D5AFE" android:pathData="M50.5,58 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0" />
+</vector>
