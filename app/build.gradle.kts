@@ -21,7 +21,7 @@ android {
         applicationId = "com.dhruvaxtechnologies.clockaroo"
         minSdk = 26
         targetSdk = 36
-        versionCode = 6
+        versionCode = 7
         versionName = "2.2"
         // Only the 14 languages Clockaroo is translated into (libraries bring dozens more)
         resourceConfigurations += listOf("en", "hi", "kn", "ta", "te", "bn", "zh", "es", "ar", "fr", "pt", "ru", "ja", "de")
@@ -61,6 +61,11 @@ android {
     }
 
     buildFeatures { compose = true }
+    bundle {
+        language { enableSplit = false }
+        density { enableSplit = false }
+        abi { enableSplit = false }
+    }
 }
 
 kotlin {
